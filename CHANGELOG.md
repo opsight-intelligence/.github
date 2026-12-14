@@ -5,6 +5,16 @@ All notable changes to the organisation profile are recorded here. The format fo
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-14
+
+### Changed
+- Profile README: the platform runs three domain engines, fraud, procurement and
+  manufacturing; AI governance is the OpSentry product, not an engine. The
+  open-source list now includes the Homebrew tap. Matches the architecture overview.
+
+### Added
+- `.gitignore` for local agent-loop working files and a `.claude/harness.json`.
+
 ## [0.2.1] - 2026-11-17
 
 ### Added
